@@ -1,0 +1,52 @@
+/* Mobile-first • RTL • Arabic */
+:root {
+  --color-primary: #0f766e;
+  --color-primary-light: #14b8a6;
+  --color-surface: #f0fdfa;
+  --color-card: #ffffff;
+  --color-text: #134e4a;
+  --color-text-muted: #5eead4;
+  --font-arabic: 'IBM Plex Sans Arabic', sans-serif;
+  --radius: 12px;
+  --shadow: 0 2px 8px rgba(15, 118, 110, 0.08);
+  --safe-top: env(safe-area-inset-top);
+  --safe-bottom: env(safe-area-inset-bottom);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-arabic);
+  background: var(--color-surface);
+  color: var(--color-text);
+  min-height: 100dvh;
+  padding: var(--safe-top) 0 var(--safe-bottom);
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}

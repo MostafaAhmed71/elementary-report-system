@@ -1,0 +1,116 @@
+/* iOS Button Styles */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family);
+    border: none;
+    cursor: pointer;
+    border-radius: var(--radius-pill);
+    /* Pill Shape */
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    outline: none;
+    font-size: 15px;
+    /* iOS standard size */
+}
+
+/* Rubber Band Effect on Click */
+.btn:active:not(:disabled) {
+    transform: scale(0.94);
+}
+
+.btn-primary {
+    background-color: var(--ios-blue);
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+    filter: brightness(105%);
+    box-shadow: 0 6px 16px rgba(0, 122, 255, 0.4);
+}
+
+.btn-secondary {
+    background-color: rgba(0, 0, 0, 0.05);
+    /* Very light gray */
+    color: var(--ios-blue);
+    backdrop-filter: blur(10px);
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.btn-danger {
+    background-color: rgba(255, 59, 48, 0.1);
+    color: var(--ios-red);
+}
+
+.btn-danger:hover:not(:disabled) {
+    background-color: rgba(255, 59, 48, 0.2);
+}
+
+.btn-sm {
+    padding: 6px 14px;
+    font-size: 13px;
+}
+
+.btn-md {
+    padding: 10px 22px;
+    font-size: 15px;
+}
+
+.btn-lg {
+    padding: 14px 32px;
+    font-size: 17px;
+}
+
+/* iOS Input Fields */
+.input-field {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 14px;
+    /* Soft rounding */
+    font-family: var(--font-family);
+    font-size: 16px;
+    /* Stop zoom on mobile */
+    background-color: rgba(255, 255, 255, 0.6);
+    /* Translucent */
+    color: var(--text-main);
+    transition: all 0.2s ease;
+    backdrop-filter: blur(12px);
+}
+
+.input-field:focus {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-color: var(--ios-blue);
+    box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.15);
+    outline: none;
+}
+
+/* iOS Glass Card */
+.card {
+    background: rgba(255, 255, 255, 0.6);
+    /* Frosted Glass */
+    backdrop-filter: blur(35px) saturate(180%);
+    -webkit-backdrop-filter: blur(35px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: var(--radius-ios);
+    padding: 24px;
+    box-shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.05),
+        0 10px 15px -3px rgba(0, 0, 0, 0.05),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+    /* Soft diffuse shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.12);
+    background: rgba(255, 255, 255, 0.7);
+    /* Lighten on hover */
+}

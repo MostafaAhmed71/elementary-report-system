@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = "client/dist"
+
+# إرجاع أيقونة للمتصفح عند طلب favicon.ico (تجنب 404)
+[[redirects]]
+  from = "/favicon.ico"
+  to = "/favicon.svg"
+  status = 200
+
+# SPA: كل المسارات توجّه إلى index.html حتى يتولى React Router (مثل /login)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

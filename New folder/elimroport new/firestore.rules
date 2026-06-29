@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // أي مستخدم مسجّل يمكنه قراءة/كتابة وثيقته فقط: users/{uid}
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+    match /users/{userId} {
+      // القراءة: أي مستخدم مسجّل (لتحميل الملف الشخصي دون مشكلة صلاحيات)
+      allow read: if isSignedIn();
+      // الكتابة: المالك فقط
+      allow write: if isOwner(userId);
+    }
+    match /requests/{requestId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && request.resource.data.parentId == request.auth.uid;
+      allow update, delete: if isSignedIn() && resource.data.status != 'sent';
+    }
+    match /auditLog/{logId} {
+      allow read, create: if isSignedIn();
+    }
+    match /reportOptions/{optionId} {
+      allow read: if isSignedIn();
+    }
+  }
+}

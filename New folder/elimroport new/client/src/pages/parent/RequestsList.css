@@ -1,0 +1,12 @@
+.parent-requests .page-title { margin-bottom: 1rem; }
+.add-btn { margin-bottom: 1rem; display: inline-block; padding: 0.75rem 1.25rem; background: var(--color-primary); color: #fff; border-radius: var(--radius); font-weight: 600; }
+.empty { color: var(--color-text-muted); margin: 1rem 0; }
+.request-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; }
+.request-card { background: var(--color-card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1rem; }
+.request-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem; }
+.request-name { font-weight: 600; }
+.request-grade { font-size: 0.9rem; color: var(--color-text-muted); }
+.request-meta { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--color-text-muted); }
+.request-status { font-weight: 500; }
+.status-new { color: #0f766e; }
+.status-sent { color: #059669; }

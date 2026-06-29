@@ -1,0 +1,33 @@
+.agent-dashboard .page-title { margin-bottom: 1rem; }
+.load-error { background: #fef2f2; color: #b91c1c; padding: 1rem; border-radius: var(--radius); margin-bottom: 1rem; }
+.load-error p { margin: 0 0 0.5rem; }
+.load-error .btn { margin-top: 0.5rem; }
+.agent-dashboard .empty { color: var(--color-text-muted); margin: 1rem 0; }
+.agent-dashboard .empty-hint { font-size: 0.875rem; margin: 0.5rem 0; max-width: 32rem; }
+.agent-dashboard .empty-hint code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.8rem; }
+.filter-tabs { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 1rem; }
+.filter-tabs button { padding: 0.5rem 0.75rem; border-radius: var(--radius); background: #e2e8f0; color: var(--color-text); font-size: 0.875rem; }
+.filter-tabs button.active { background: var(--color-primary); color: #fff; }
+.agent-dashboard .request-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; }
+.agent-dashboard .request-card { background: var(--color-card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1rem; }
+.agent-dashboard .request-row { display: flex; justify-content: space-between; margin-bottom: 0.35rem; }
+.agent-dashboard .request-name { font-weight: 600; }
+.agent-dashboard .request-grade { color: var(--color-text-muted); }
+.agent-dashboard .request-meta { font-size: 0.8rem; color: var(--color-text-muted); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.btn-audit { padding: 0.25rem 0.5rem; font-size: 0.75rem; background: #e0f2fe; color: #0369a1; border-radius: 6px; }
+.agent-dashboard .request-phone { direction: ltr; }
+.modified-by-teacher { font-size: 0.8rem; color: #b45309; margin: 0.35rem 0 0.5rem; padding: 0.35rem 0.5rem; background: #fef3c7; border-radius: 6px; }
+.subjects { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.5rem; }
+.subject-tag { background: #e0f2fe; color: #0369a1; padding: 0.2rem 0.5rem; border-radius: 6px; font-size: 0.8rem; }
+.card-actions { margin-top: 0.75rem; }
+.card-actions .btn { margin-left: 0.5rem; }
+.agent-form label { display: block; margin-top: 0.75rem; font-size: 0.875rem; font-weight: 500; }
+.agent-form input, .agent-form select { width: 100%; max-width: 280px; margin-top: 0.25rem; padding: 0.5rem; border: 1px solid #e2e8f0; border-radius: var(--radius); }
+.subject-checkboxes { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin-top: 0.25rem; margin-bottom: 0.5rem; }
+.checkbox-label { display: flex; align-items: center; gap: 0.35rem; cursor: pointer; font-weight: 400; }
+.checkbox-label input { width: auto; }
+.teacher-assignments { margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.assign-row { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.assign-row .assign-subject { min-width: 100px; }
+.assign-row select { flex: 1; min-width: 120px; }
+.agent-form .edit-actions { margin-top: 1rem; display: flex; gap: 0.5rem; }

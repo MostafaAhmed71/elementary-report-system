@@ -1,0 +1,56 @@
+.layout {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-header {
+  background: var(--color-primary);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-shrink: 0;
+  padding-left: max(1rem, var(--safe-top));
+  padding-right: max(1rem, var(--safe-top));
+}
+
+.layout-brand {
+  font-weight: 700;
+  font-size: 1rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.layout-user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.layout-role {
+  font-size: 0.875rem;
+  opacity: 0.95;
+}
+
+.layout-logout {
+  padding: 0.35rem 0.6rem;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+}
+
+.layout-main {
+  flex: 1;
+  padding: 1rem;
+  padding-bottom: max(1rem, var(--safe-bottom));
+  overflow: auto;
+}
+
+@media (min-width: 768px) {
+  .layout-brand { font-size: 1.125rem; }
+  .layout-main { padding: 1.5rem; max-width: 720px; margin: 0 auto; width: 100%; }
+}
